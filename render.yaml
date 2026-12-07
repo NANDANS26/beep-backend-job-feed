@@ -2,6 +2,7 @@ services:
   - type: web
     name: beep-job-feed-api
     runtime: python
+    plan: free
     buildCommand: python -m compileall -q jobfeed
     startCommand: python -m jobfeed.server --host 0.0.0.0
     healthCheckPath: /health
